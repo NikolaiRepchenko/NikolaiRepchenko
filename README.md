@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nikolai Repchenko 👋
 
-<!--
-**NikolaiRepchenko/NikolaiRepchenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer with 5+ years of experience in testing web applications, APIs, and integrations.
 
-Here are some ideas to get you started:
+## 🔧 Tech stack
+- API testing (Postman, Swagger)
+- SQL (PostgreSQL)
+- Kafka
+- Functional / Integration / E2E testing
+- AI testing (RAG, LLM)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About me
+I work with complex systems, integrations, and AI-based solutions.  
+Focused on quality and reliability.
+
+## 📫 Contact
+- Telegram: @NikolaiRepcenko
